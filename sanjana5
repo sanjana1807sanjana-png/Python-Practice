@@ -1,0 +1,8 @@
+def calculate_marks(m1, m2, m3):
+    total = m1 + m2 + m3
+    average = total / 3
+
+    print("Total Marks:", total)
+    print("Average Marks:", average)
+
+calculate_marks(85, 90, 95)
