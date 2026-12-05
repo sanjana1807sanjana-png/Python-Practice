@@ -1,0 +1,12 @@
+try:
+    num = int(input("Enter a number: "))
+    result = num * num
+
+except ValueError:
+    print("Invalid input")
+
+else:
+    print("Square:", result)
+
+finally:
+    print("Program completed")
