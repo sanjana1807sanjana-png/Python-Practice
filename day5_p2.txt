@@ -1,0 +1,11 @@
+student = {
+    "name": "Sanjana",
+    "age": 21,
+    "branch": "ECE",
+    "college": "Engineering College"
+}
+
+print("Student Information")
+
+for key, value in student.items():
+    print(key, ":", value)

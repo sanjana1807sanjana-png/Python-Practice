@@ -1,7 +1,9 @@
-def add(a, b):
-    result = a + b
-    return result
+mark1 = float(input("Enter subject 1 marks: "))
+mark2 = float(input("Enter subject 2 marks: "))
+mark3 = float(input("Enter subject 3 marks: "))
 
-answer = add(10, 20)
+total = mark1 + mark2 + mark3
+average = total / 3
 
-print("Addition:", answer)
+print("Total Marks:", total)
+print("Average Marks:", average)

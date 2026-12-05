@@ -1,5 +1,4 @@
-with open("student.txt", "r") as file:
-    data = file.read()
+num = int(input("Enter a number: "))
 
-print("Student Details:")
-print(data)
+for i in range(1, 11):
+    print(num, "x", i, "=", num * i)
